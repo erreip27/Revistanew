@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Revista Digital — IEO Siete de Agosto</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- BOTON MENU -->
+  <button id="openMenu" class="menu-btn" aria-label="Abrir secciones">☰</button>
+
+  <!-- SIDE MENU -->
+  <aside id="sideMenu" class="side-menu" aria-hidden="true">
+    <button id="closeMenu" class="close-btn" aria-label="Cerrar">✖</button>
+    <h3>Secciones</h3>
+    <nav>
+      <a href="articulos/vida-escolar.html">Vida Escolar</a>
+      <a href="articulos/proyectos.html">Proyectos Pedagógicos</a>
+      <a href="articulos/arte-cultura.html">Arte y Cultura</a>
+      <a href="articulos/deportes.html">Deportes y Recreación</a>
+      <a href="creditos.html">Webgrafía</a>
+    </nav>
+  </aside>
+
+  <!-- HEADER / PORTADA -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo">
+        <img src="https://i.imgur.com/1mHNuWv.png" alt="Logo IEO Siete de Agosto">
+      </div>
+      <div class="hero-text">
+        <h1>Revista Digital<br><span>Institución Etnoeducativa Siete de Agosto</span></h1>
+        <p class="lead">Edición: Temporada 1 — Arte y Cultura</p>
+        <a href="#revista" class="cta btn">Explorar revista</a>
+      </div>
+    </div>
+    <!-- portada: Arte y Cultura -->
+    <img class="hero-image" src="https://i.imgur.com/d74lxE2.png" alt="Portada — Arte y Cultura">
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="revista" class="container">
+    <section class="main-card">
+      <h2>Portada destacada</h2>
+      <div class="featured">
+        <img src="https://i.imgur.com/d74lxE2.png" alt="Arte y Cultura destacada">
+        <div>
+          <h3>Talentos en Escena: festival escolar</h3>
+          <p class="muted">Música, danza y teatro mostraron la creatividad de los estudiantes. Una fiesta del arte que conecta aula y comunidad.</p>
+          <a class="btn read" href="articulos/arte-cultura.html">Leer más</a>
+        </div>
+      </div>
+
+      <hr>
+
+      <h2>Secciones</h2>
+      <div class="art-list">
+        <article class="art-card" data-href="articulos/vida-escolar.html">
+          <img src="https://i.imgur.com/VDTHL76.png" alt="Vida Escolar">
+          <div class="meta">
+            <h4>Vida Escolar</h4>
+            <p>Actividades y proyectos que fortalecen la convivencia y el aprendizaje.</p>
+            <a class="btn read" href="articulos/vida-escolar.html">Leer</a>
+          </div>
+        </article>
+
+        <article class="art-card" data-href="articulos/proyectos.html">
+          <img src="https://i.imgur.com/4gE6mKf.png" alt="Proyectos">
+          <div class="meta">
+            <h4>Proyectos pedagógicos</h4>
+            <p>Huerta escolar, PRAE y salidas pedagógicas que transforman el aula.</p>
+            <a class="btn read" href="articulos/proyectos.html">Leer</a>
+          </div>
+        </article>
+
+        <article class="art-card" data-href="articulos/arte-cultura.html">
+          <img src="https://i.imgur.com/d74lxE2.png" alt="Arte">
+          <div class="meta">
+            <h4>Arte y Cultura</h4>
+            <p>Festivales, talleres y expresión artística de la comunidad estudiantil.</p>
+            <a class="btn read" href="articulos/arte-cultura.html">Leer</a>
+          </div>
+        </article>
+
+        <article class="art-card" data-href="articulos/deportes.html">
+          <img src="https://i.imgur.com/3rcEWHH.png" alt="Deportes">
+          <div class="meta">
+            <h4>Deportes y Recreación</h4>
+            <p>Torneos, formación y vida sana dentro y fuera del colegio.</p>
+            <a class="btn read" href="articulos/deportes.html">Leer</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="side-card">
+        <h4>Convocatoria redactores</h4>
+        <p>¿Quieres escribir para la revista? Envía tu propuesta a <strong>revista@ieo.edu.co</strong></p>
+      </div>
+
+      <div class="side-card">
+        <h4>Webgrafía</h4>
+        <p><a href="creditos.html">Fuentes y créditos</a></p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 Revista Digital — IEO Siete de Agosto</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
